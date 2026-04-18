@@ -1,0 +1,11 @@
+account_id_sha256,community,in_degree,betweenness_pct
+# NOTE: This file will contain the actual anonymised data upon paper acceptance.
+# Columns:
+#   account_id_sha256  : SHA-256 hash of the Twitter numeric user ID
+#   community          : Louvain community label (1–7; 1=largest pro-government,
+#                        7=largest opposition cluster, 2-6=minor partisan blocs)
+#   in_degree          : Weighted in-degree (sum of edge weights from all followers)
+#   betweenness_pct    : Betweenness centrality expressed as network percentile (0–100)
+#
+# Raw usernames and tweet IDs are NOT included.
+# Contact bakus@gantep.edu.tr to request access under Twitter/X Academic Data Use Agreement.

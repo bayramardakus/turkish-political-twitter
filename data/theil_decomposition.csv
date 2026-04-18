@@ -1,0 +1,7 @@
+component,value,ci_lower,ci_upper,notes
+T_total,1.87,1.79,1.95,"Total Theil index of digital voice inequality"
+T_between,0.94,0.88,1.00,"Between-group component (structural factors)"
+T_between_urban_rural,0.41,0.36,0.46,"Urban/rural axis contribution"
+T_between_income_quartile,0.53,0.48,0.59,"Income-quartile axis contribution (dominant)"
+T_within,0.93,0.87,0.99,"Within-group component (individual variation)"
+between_group_share_pct,50.3,,,,"Percentage of T_total explained by structural factors"

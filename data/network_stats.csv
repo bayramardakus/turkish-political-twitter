@@ -1,0 +1,12 @@
+statistic,observed,null_model_mean,null_model_sd,notes
+Nodes |V|,48732,,,"Twitter accounts active in political discourse, 2023 election period"
+Weighted edges |E|,1247839,,,"Follow/retweet interactions"
+Mean in-degree k_bar,25.6,25.6,,"By construction (configuration model null)"
+Second moment <k^2>,12847,,,"Drives epidemic threshold divergence"
+In-degree Gini G_in,0.91,0.12,0.01,"Null: Erdos-Renyi"
+Clustering coefficient C,0.34,0.003,0.001,
+Average path length l,4.2,,,"Hops; null model not applicable"
+Louvain modularity Q,0.67,0.031,0.008,
+Communities detected K,7,,,"Louvain + spectral gap confirmation"
+Fiedler value lambda_2,0.021,0.48,0.03,"Low value confirms deep community separation"
+Spectral gap Delta_lambda,0.18,,,"lambda_8 - lambda_7"
